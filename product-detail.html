@@ -1,0 +1,301 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-container": "#819e79",
+              "primary-fixed": "#fbdcce",
+              "surface": "#fdf8f5",
+              "tertiary": "#071e05",
+              "on-error-container": "#93000a",
+              "surface-bright": "#fdf8f5",
+              "outline": "#81756f",
+              "primary": "#25160e",
+              "on-background": "#1c1b1a",
+              "outline-variant": "#d3c3bd",
+              "tertiary-container": "#1c3418",
+              "on-secondary-fixed-variant": "#544437",
+              "surface-tint": "#705a4f",
+              "on-secondary-container": "#736153",
+              "tertiary-fixed": "#cdebc1",
+              "secondary-fixed-dim": "#d9c2b1",
+              "primary-fixed-dim": "#dec1b3",
+              "on-error": "#ffffff",
+              "surface-container-high": "#ece7e4",
+              "on-primary-container": "#aa9084",
+              "surface-variant": "#e6e2df",
+              "on-surface-variant": "#4f4540",
+              "surface-container-lowest": "#ffffff",
+              "on-primary": "#ffffff",
+              "on-primary-fixed": "#281810",
+              "surface-container-highest": "#e6e2df",
+              "on-tertiary-fixed-variant": "#344d2e",
+              "secondary": "#6d5b4d",
+              "background": "#fdf8f5",
+              "inverse-surface": "#32302e",
+              "on-tertiary-fixed": "#082007",
+              "secondary-fixed": "#f7decc",
+              "surface-container-low": "#f8f3f0",
+              "on-secondary-fixed": "#25190e",
+              "on-tertiary": "#ffffff",
+              "on-surface": "#1c1b1a",
+              "on-primary-fixed-variant": "#574238",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed-dim": "#b1cfa7",
+              "surface-container": "#f2edea",
+              "inverse-on-surface": "#f5f0ed",
+              "primary-container": "#3c2a21",
+              "error": "#ba1a1a",
+              "secondary-container": "#f7decc",
+              "surface-dim": "#ded9d6",
+              "error-container": "#ffdad6",
+              "inverse-primary": "#dec1b3"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .serif-caps {
+            font-family: 'Noto Serif', serif;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full flex justify-between items-center px-8 py-6 max-w-full mx-auto bg-[#fdf8f5]/80 dark:bg-[#25160e]/80 backdrop-blur-md z-50 tonal-shift bg-[#f8f3f0] dark:bg-[#3c2a21]">
+<div class="text-2xl font-serif font-bold text-[#25160e] dark:text-[#fdf8f5]">
+            <a href="index.html">The Sensory Roast</a>
+        </div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-[#3c2a21]/70 dark:text-[#fdf8f5]/70 hover:text-[#25160e] dark:hover:text-[#ffffff] transition-colors" href="index.html">Trang chủ</a>
+<a class="text-[#25160e] dark:text-[#ffffff] border-b-2 border-[#25160e] dark:border-[#fbdcce] pb-1 font-bold" href="products.html">Sản phẩm</a>
+<a class="text-[#3c2a21]/70 dark:text-[#fdf8f5]/70 hover:text-[#25160e] dark:hover:text-[#ffffff] transition-colors" href="index.html">Câu chuyện</a>
+<a class="text-[#3c2a21]/70 dark:text-[#fdf8f5]/70 hover:text-[#25160e] dark:hover:text-[#ffffff] transition-colors" href="index.html">Liên hệ</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-[#3c2a21] dark:text-[#fbdcce] hover:bg-[#fbdcce]/20 p-2 rounded-full transition-all">search</button>
+<button class="material-symbols-outlined text-[#3c2a21] dark:text-[#fbdcce] hover:bg-[#fbdcce]/20 p-2 rounded-full transition-all">person</button>
+<div onclick="window.location.href='cart.html'" class="relative group cursor-pointer flex items-center gap-2 bg-primary text-on-primary px-5 py-2 rounded-full transition-all active:scale-95"><span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">shopping_bag</span><span class="text-xs font-bold uppercase tracking-wider">Giỏ hàng</span></div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Breadcrumb -->
+<nav class="mb-12 flex items-center gap-2 text-sm text-on-surface-variant font-medium">
+<a class="hover:text-primary transition-colors" href="products.html">Sản phẩm</a>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="products.html">Cà phê Hạt</a>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-primary font-bold">Arabica Cầu Đất</span>
+</nav>
+<!-- Product Hero Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Left: Image Gallery (Asymmetric Editorial Style) -->
+<div class="lg:col-span-7 space-y-8">
+<div class="relative group overflow-hidden rounded-xl bg-surface-container-low">
+<img alt="Cà phê Arabica Cầu Đất" class="w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Premium coffee beans in a matte black minimalist bag on a warm wooden surface with soft cinematic sunlight and coffee steam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeHkxe0Q3c1hioksBGl33xdTLGfYZli5YAs1ZItkyqmqMqmvWg8E1v5t9YIKjCca4JXCBkjx2bk8jS3EOnpbCtMGx-RS1KXbCPKgw89zooNTbXj26R4QkTHbR1DVP5XwUG-hU4h7cJE9-KSC3iXUr2BoswFBDQCsDfq6Fo7T5kBPlqUtH_DHVX3iga5vuCp-wpLh47QrtKMjoCROM00RW0ePB0xdEPlPgWzRIsg2DoFdRYvpbPP_ihNAUGMhWJgitCD9-DB6lLDWyS"/>
+<div class="absolute top-6 left-6">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-4 py-1.5 rounded-full text-xs font-bold serif-caps">
+                            Premium Reserve
+                        </span>
+</div>
+</div>
+<!-- Secondary images with editorial overlap -->
+<div class="grid grid-cols-2 gap-8 -mt-12 relative z-10 px-6">
+<div class="rounded-xl overflow-hidden bg-surface-container shadow-xl">
+<img alt="Chi tiết hạt cà phê" class="w-full aspect-square object-cover" data-alt="Extreme close up of roasted Arabica coffee beans showing rich oily texture and perfect brown color" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv2LTnTVJEF71p11BMLY_Cxxb5rXVZaKNoZ75mPfokfd9J0qIE9zPXC3ZWmKwaQD5gXBh6nf2YdnhbhIaxKp1P9v4kBZ87Khb05BjlZD6LT5ozu7ygjECC093L3mFMX8t8OJVW7v1avUFA12sgRl9CPywI5ZFUZzmI3ZVJJzNOZm-Pb3w5_gTlJc8F8_JYnEgpluyAeJOhJZzyhuS6Z3ZnyBsH_Hq_nZzd1PnBcxCKXqoGi4yz0s40cXBqLPhmgNNwNX5-6cqjw7_H"/>
+</div>
+<div class="rounded-xl overflow-hidden bg-surface-container translate-y-8 shadow-xl">
+<img alt="Tách cà phê pha sẵn" class="w-full aspect-square object-cover" data-alt="A perfectly poured cup of black coffee in a textured ceramic mug on a rustic stone table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB128Xz6DrNGpe16gxEE59dmRafcDD62e0969L1yG3KCf-xEuQI9k9RTqPccyzS-K1QxUFmoF0hANsfvoA6GxP2d9mCS8d-90DYaKapTdoFWAjgpzt7TioQVyEkTbWfBQv-u4xBzTE9FoHbQOFHfzQmpL-ddMqQexUHs8m7Me71Mpww9_CzQZzJHQ8RKpbzZ3XPbbmj3lVG0EpYZu59kCt0P8RTmdxFt1mMNWHXG0h7E31sZEy8AdceXikgsUcXVDqOTTxUnD3pe9c9"/>
+</div>
+</div>
+</div>
+<!-- Right: Product Info -->
+<div class="lg:col-span-5 flex flex-col gap-10">
+<header>
+<h1 class="font-headline text-5xl md:text-6xl text-primary leading-tight mb-4">
+                        Cà phê Arabica Cầu Đất
+                    </h1>
+<div class="flex items-center gap-4">
+<span class="text-3xl font-light text-secondary">350.000đ</span>
+<div class="h-1 w-12 bg-outline-variant/30"></div>
+<div class="flex items-center text-tertiary-container">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm">star_half</span>
+<span class="ml-2 text-xs font-bold font-label uppercase tracking-widest">(24 Đánh giá)</span>
+</div>
+</div>
+</header>
+<!-- Product Attributes -->
+<div class="space-y-8">
+<!-- Weight Selector -->
+<div class="space-y-4">
+<label class="font-headline text-lg italic text-primary">Khối lượng</label>
+<div class="flex flex-wrap gap-3">
+<button class="px-8 py-3 rounded-full border border-primary bg-primary text-on-primary font-bold transition-all hover:shadow-lg">250g</button>
+<button class="px-8 py-3 rounded-full border border-outline-variant text-on-surface-variant font-medium hover:border-primary transition-all">500g</button>
+<button class="px-8 py-3 rounded-full border border-outline-variant text-on-surface-variant font-medium hover:border-primary transition-all">1kg</button>
+</div>
+</div>
+<!-- Roast Level & Taste Profile Bento -->
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-6 rounded-xl space-y-2">
+<span class="text-[10px] uppercase tracking-[0.2em] font-bold text-on-surface-variant">Độ rang</span>
+<div class="flex items-center gap-2">
+<span class="font-headline text-xl text-primary">Medium</span>
+<span class="w-2 h-2 rounded-full bg-secondary-fixed-dim"></span>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl space-y-2">
+<span class="text-[10px] uppercase tracking-[0.2em] font-bold text-on-surface-variant">Vùng trồng</span>
+<p class="font-headline text-xl text-primary">Đà Lạt</p>
+</div>
+</div>
+<!-- Flavor Chips -->
+<div class="space-y-4">
+<label class="font-headline text-lg italic text-primary">Hương vị chủ đạo</label>
+<div class="flex flex-wrap gap-3">
+<span class="flex items-center gap-2 bg-tertiary-fixed px-4 py-2 rounded-lg text-on-tertiary-fixed font-bold text-sm">
+<span class="material-symbols-outlined text-base">filter_drama</span>
+                                Vị chua thanh
+                            </span>
+<span class="flex items-center gap-2 bg-primary-fixed px-4 py-2 rounded-lg text-on-primary-fixed font-bold text-sm">
+<span class="material-symbols-outlined text-base">hive</span>
+                                Hậu ngọt
+                            </span>
+<span class="flex items-center gap-2 bg-surface-container-high px-4 py-2 rounded-lg text-primary font-bold text-sm">
+<span class="material-symbols-outlined text-base">nature</span>
+                                Hương thảo mộc
+                            </span>
+</div>
+</div>
+</div>
+<!-- Description -->
+<div class="space-y-4 text-on-surface-variant leading-relaxed">
+<p>
+                        Arabica Cầu Đất được mệnh danh là "Nữ hoàng cà phê" của Việt Nam. Được trồng ở độ cao trên 1.500m, những hạt cà phê này sở hữu hương thơm nồng nàn, vị chua thanh thoát hòa quyện cùng hậu vị ngọt kéo dài đầy tinh tế.
+                    </p>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<button onclick="window.location.href='cart.html'" class="flex-1 bg-primary text-on-primary py-5 rounded-full font-bold uppercase tracking-widest text-sm transition-all hover:bg-primary-container active:scale-95 flex items-center justify-center gap-3"><span class="material-symbols-outlined">shopping_cart</span> Mua ngay</button>
+<button class="sm:px-8 py-5 rounded-full border border-outline text-primary font-bold uppercase tracking-widest text-sm transition-all hover:bg-primary hover:text-on-primary active:scale-95 flex items-center justify-center">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<!-- Trust Badges -->
+<div class="grid grid-cols-3 pt-8 border-t border-outline-variant/20 gap-4 text-center">
+<div class="space-y-2">
+<span class="material-symbols-outlined text-secondary text-3xl">verified</span>
+<p class="text-[10px] font-bold uppercase tracking-tighter">100% Nguyên chất</p>
+</div>
+<div class="space-y-2">
+<span class="material-symbols-outlined text-secondary text-3xl">local_shipping</span>
+<p class="text-[10px] font-bold uppercase tracking-tighter">Giao nhanh 2h</p>
+</div>
+<div class="space-y-2">
+<span class="material-symbols-outlined text-secondary text-3xl">eco</span>
+<p class="text-[10px] font-bold uppercase tracking-tighter">Canh tác hữu cơ</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Details Tabs Section (Editorial Layout) -->
+<section class="mt-32">
+<div class="max-w-4xl mx-auto space-y-16">
+<div class="text-center space-y-6">
+<h2 class="font-headline text-4xl text-primary">Hành trình từ Nông trại đến Tách cà phê</h2>
+<div class="w-24 h-1 bg-primary-fixed mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="space-y-6">
+<h3 class="font-headline text-2xl italic">Quy trình thu hoạch</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            Mỗi quả cà phê đều được hái tay chọn lọc khi đạt độ chín mọng hoàn hảo. Sau đó, chúng được xử lý bằng phương pháp chế biến ướt truyền thống để giữ trọn vẹn hương vị thuần khiết nhất của vùng đất Cầu Đất.
+                        </p>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-sm font-bold text-primary">
+<span class="w-1.5 h-1.5 bg-tertiary rounded-full"></span>
+                                Độ cao: 1.650m so với mực nước biển
+                            </li>
+<li class="flex items-center gap-3 text-sm font-bold text-primary">
+<span class="w-1.5 h-1.5 bg-tertiary rounded-full"></span>
+                                Giống hạt: Typica &amp; Bourbon
+                            </li>
+<li class="flex items-center gap-3 text-sm font-bold text-primary">
+<span class="w-1.5 h-1.5 bg-tertiary rounded-full"></span>
+                                Phương pháp: Chế biến ướt (Full Washed)
+                            </li>
+</ul>
+</div>
+<div class="rounded-2xl overflow-hidden shadow-2xl rotate-2">
+<img alt="Nông trại cà phê" class="w-full h-80 object-cover" data-alt="Lush green coffee plantation on a misty mountain slope in Da Lat, Vietnam, at sunrise" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8gXIDU1-4ppTZYO9Wu3DBP_jI3eZ8oOuvwSjhmm92xm3PalNn07SQfypSDBsGDR10mp6k6_QFFpkQXC8wtKYOzpAXgx35ZBfpN1YZMgKN6ndCOKwkNAwjEaPNyorz-zAdo1W6HTkokPA3yHpmL_iy3-UCFTDnGXaudnJA8rCQZxpsnINnoR9OcadukvuDJrnRed9vHDDCwDxrnFPZJQ1eWz3EBew7xgn6MSFtIa-n4MoSzcLIAEHdtffo0sv1IjYmBRJMQvi-iTn7"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f8f3f0] dark:bg-[#1a0f0a] full-width py-12 px-8 mt-24">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 w-full max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="text-xl font-serif italic text-[#25160e] dark:text-[#fdf8f5] mb-6">The Sensory Roast</div>
+<p class="font-sans text-sm text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 leading-relaxed">
+                    Nâng tầm trải nghiệm cà phê của bạn với những hạt Arabica tuyển chọn tinh khiết nhất.
+                </p>
+</div>
+<div>
+<h4 class="font-serif text-lg text-[#25160e] dark:text-[#fdf8f5] mb-6">Liên kết</h4>
+<ul class="space-y-4 font-sans text-sm">
+<li><a class="text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-[#25160e] dark:hover:text-[#ffffff] hover:translate-x-1 transition-all inline-block" href="products.html">Sản phẩm</a></li>
+<li><a class="text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-[#25160e] dark:hover:text-[#ffffff] hover:translate-x-1 transition-all inline-block" href="index.html">Câu chuyện</a></li>
+<li><a class="text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-[#25160e] dark:hover:text-[#ffffff] hover:translate-x-1 transition-all inline-block" href="index.html">Vận chuyển</a></li>
+<li><a class="text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-[#25160e] dark:hover:text-[#ffffff] hover:translate-x-1 transition-all inline-block" href="index.html">Liên hệ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-serif text-lg text-[#25160e] dark:text-[#fdf8f5] mb-6">Pháp lý</h4>
+<ul class="space-y-4 font-sans text-sm">
+<li><a class="text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-[#25160e] dark:hover:text-[#ffffff] hover:translate-x-1 transition-all inline-block" href="index.html">Chính sách bảo mật</a></li>
+<li><a class="text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-[#25160e] dark:hover:text-[#ffffff] hover:translate-x-1 transition-all inline-block" href="#">Điều khoản dịch vụ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-serif text-lg text-[#25160e] dark:text-[#fdf8f5] mb-6">Đăng ký bản tin</h4>
+<div class="flex gap-2">
+<input class="bg-surface-container-high border-none rounded-full px-6 py-3 w-full text-sm focus:ring-1 focus:ring-primary" placeholder="Email của bạn" type="email"/>
+<button class="bg-primary text-on-primary w-12 h-12 flex items-center justify-center rounded-full hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto pt-12 mt-12 border-t border-[#3c2a21]/10 text-center font-sans text-xs text-[#3c2a21]/40 dark:text-[#fdf8f5]/40">
+            © 2024 The Sensory Roast. All rights reserved.
+        </div>
+</footer>
+</body></html>

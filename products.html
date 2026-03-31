@@ -1,0 +1,378 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-container": "#819e79",
+              "primary-fixed": "#fbdcce",
+              "surface": "#fdf8f5",
+              "tertiary": "#071e05",
+              "on-error-container": "#93000a",
+              "surface-bright": "#fdf8f5",
+              "outline": "#81756f",
+              "primary": "#25160e",
+              "on-background": "#1c1b1a",
+              "outline-variant": "#d3c3bd",
+              "tertiary-container": "#1c3418",
+              "on-secondary-fixed-variant": "#544437",
+              "surface-tint": "#705a4f",
+              "on-secondary-container": "#736153",
+              "tertiary-fixed": "#cdebc1",
+              "secondary-fixed-dim": "#d9c2b1",
+              "primary-fixed-dim": "#dec1b3",
+              "on-error": "#ffffff",
+              "surface-container-high": "#ece7e4",
+              "on-primary-container": "#aa9084",
+              "surface-variant": "#e6e2df",
+              "on-surface-variant": "#4f4540",
+              "surface-container-lowest": "#ffffff",
+              "on-primary": "#ffffff",
+              "on-primary-fixed": "#281810",
+              "surface-container-highest": "#e6e2df",
+              "on-tertiary-fixed-variant": "#344d2e",
+              "secondary": "#6d5b4d",
+              "background": "#fdf8f5",
+              "inverse-surface": "#32302e",
+              "on-tertiary-fixed": "#082007",
+              "secondary-fixed": "#f7decc",
+              "surface-container-low": "#f8f3f0",
+              "on-secondary-fixed": "#25190e",
+              "on-tertiary": "#ffffff",
+              "on-surface": "#1c1b1a",
+              "on-primary-fixed-variant": "#574238",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed-dim": "#b1cfa7",
+              "surface-container": "#f2edea",
+              "inverse-on-surface": "#f5f0ed",
+              "primary-container": "#3c2a21",
+              "error": "#ba1a1a",
+              "secondary-container": "#f7decc",
+              "surface-dim": "#ded9d6",
+              "error-container": "#ffdad6",
+              "inverse-primary": "#dec1b3"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif", "serif"],
+              "body": ["Manrope", "sans-serif"],
+              "label": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Noto Serif', serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary-fixed selection:text-primary">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 w-full flex justify-between items-center px-8 py-6 max-w-full mx-auto bg-[#fdf8f5]/80 dark:bg-[#25160e]/80 backdrop-blur-md z-50">
+<div class="text-2xl font-serif font-bold text-[#25160e] dark:text-[#fdf8f5]">
+            <a href="index.html">The Sensory Roast</a>
+        </div>
+<nav class="hidden md:flex items-center space-x-10 font-serif text-[#3c2a21] dark:text-[#fdf8f5] uppercase tracking-widest text-sm">
+<a class="text-[#3c2a21]/70 dark:text-[#fdf8f5]/70 hover:text-[#25160e] dark:hover:text-[#ffffff] transition-colors" href="index.html">Trang chủ</a>
+<a class="text-[#25160e] dark:text-[#ffffff] border-b-2 border-[#25160e] dark:border-[#fbdcce] pb-1 font-bold" href="products.html">Sản phẩm</a>
+<a class="text-[#3c2a21]/70 dark:text-[#fdf8f5]/70 hover:text-[#25160e] dark:hover:text-[#ffffff] transition-colors" href="index.html">Câu chuyện</a>
+<a class="text-[#3c2a21]/70 dark:text-[#fdf8f5]/70 hover:text-[#25160e] dark:hover:text-[#ffffff] transition-colors" href="index.html">Liên hệ</a>
+</nav>
+<div class="flex items-center space-x-6">
+<button class="hover:bg-[#fbdcce]/20 dark:hover:bg-[#3c2a21]/50 p-2 rounded-full transition-all duration-300 active:scale-95">
+<span class="material-symbols-outlined text-[#3c2a21] dark:text-[#fbdcce]">search</span>
+</button>
+<button class="hover:bg-[#fbdcce]/20 dark:hover:bg-[#3c2a21]/50 p-2 rounded-full transition-all duration-300 active:scale-95">
+<span class="material-symbols-outlined text-[#3c2a21] dark:text-[#fbdcce]">person</span>
+</button>
+<button onclick="window.location.href='cart.html'" class="hover:bg-[#fbdcce]/20 p-2 rounded-full transition-all active:scale-95 duration-150 relative"><span class="material-symbols-outlined text-[#3c2a21] dark:text-[#fbdcce]">shopping_bag</span><span class="absolute top-0 right-0 bg-primary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">3</span></button>
+</div>
+</header>
+<main class="pt-32 pb-24 px-8 max-w-7xl mx-auto">
+<!-- Page Header & Search -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-8">
+<div class="max-w-2xl">
+<span class="font-label text-xs uppercase tracking-[0.2em] text-on-surface-variant mb-4 block">Boutique Selection</span>
+<h1 class="text-5xl md:text-6xl font-serif text-primary leading-tight">Danh mục sản phẩm</h1>
+<p class="mt-4 text-on-surface-variant font-body max-w-md">Khám phá những dòng cà phê Specialty tuyển chọn, rang thủ công theo mẻ nhỏ để giữ trọn hương vị nguyên bản.</p>
+</div>
+<div class="w-full md:w-96">
+<div class="relative group">
+<input class="w-full bg-surface-container-high border-none rounded-full py-4 pl-6 pr-14 focus:ring-2 focus:ring-primary-fixed transition-all placeholder:text-outline/60 text-on-surface" placeholder="Tìm kiếm hương vị..." type="text"/>
+<span class="material-symbols-outlined absolute right-5 top-1/2 -translate-y-1/2 text-primary">search</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row gap-12">
+<!-- Sidebar Filters -->
+<aside class="w-full md:w-64 space-y-10">
+<div>
+<h3 class="font-serif text-xl text-primary mb-6">Phân loại</h3>
+<div class="flex flex-col space-y-4">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-on-surface group-hover:text-primary transition-colors">Cà phê Hạt (Beans)</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-on-surface group-hover:text-primary transition-colors">Cà phê Bột (Ground)</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-on-surface group-hover:text-primary transition-colors">Dụng cụ pha chế</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-on-surface group-hover:text-primary transition-colors">Quà tặng &amp; Combo</span>
+</label>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant/20">
+<h3 class="font-serif text-xl text-primary mb-6">Vùng nguyên liệu</h3>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full bg-surface-container text-sm hover:bg-primary-fixed transition-colors">Đà Lạt</button>
+<button class="px-4 py-2 rounded-full bg-surface-container text-sm hover:bg-primary-fixed transition-colors">Ethiopia</button>
+<button class="px-4 py-2 rounded-full bg-surface-container text-sm hover:bg-primary-fixed transition-colors">Colombia</button>
+<button class="px-4 py-2 rounded-full bg-surface-container text-sm hover:bg-primary-fixed transition-colors">Kenya</button>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant/20">
+<h3 class="font-serif text-xl text-primary mb-6">Mức độ rang</h3>
+<div class="space-y-4">
+<div class="h-1 w-full bg-surface-container rounded-full relative">
+<div class="absolute inset-y-0 left-0 w-1/3 bg-primary rounded-full"></div>
+<div class="absolute top-1/2 left-1/3 -translate-y-1/2 w-4 h-4 bg-primary border-2 border-surface rounded-full shadow-sm"></div>
+</div>
+<div class="flex justify-between text-xs text-outline uppercase tracking-wider">
+<span>Light</span>
+<span>Medium</span>
+<span>Dark</span>
+</div>
+</div>
+</div>
+<div class="bg-primary-container p-6 rounded-xl text-on-primary-container">
+<p class="font-serif italic text-lg mb-4 text-primary-fixed">Ưu đãi thành viên</p>
+<p class="text-sm opacity-90 leading-relaxed mb-6">Giảm ngay 10% cho đơn hàng cà phê định kỳ hàng tháng.</p>
+<button class="w-full bg-primary-fixed text-primary font-bold py-3 rounded-full hover:bg-white transition-all text-sm uppercase tracking-widest">Đăng ký ngay</button>
+</div>
+</aside>
+<!-- Product Grid -->
+<div class="flex-1">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
+<!-- Product Card 1 -->
+<div class="group">
+<div onclick="window.location.href='product-detail.html'" style="cursor:pointer;" class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container mb-6">
+<img alt="Ethiopia Yirgacheffe coffee beans" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of premium light roasted coffee beans in a minimal ceramic bowl with soft natural window light and shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDRqFNN2pJBYS8yo0PdZg_KlW0ih02-wwEdKxy8dKvdYTee6ktRx2VreOPnqgApOCF1J7X8kQnq09s9WHmAI2GHgfY268fsRb3MITgj0pCDeWMkodwbzTI15c789QYztbs3pmKQgWBK37-ORpaZoZesP41mwpVAjazRclTqm0QyvWYEmZ-u4-nVtWzVOqlf2MBPpc56NjqNKFC27rDELPW12yGHwEl-Z8UBDahTGH3wsBPf8Opj1uVa5eLYEu6VyPgRjmwYpWiyBuT"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Mới về</span>
+</div>
+<button onclick="event.stopPropagation(); window.location.href='cart.html';" class="absolute bottom-4 right-4 w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300"><span class="material-symbols-outlined">add_shopping_cart</span></button>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-serif text-xl text-primary leading-tight">Ethiopia Yirgacheffe</h3>
+<span class="font-body font-semibold text-primary">350.000đ</span>
+</div>
+<p class="text-sm text-on-surface-variant mb-4 italic">Ghi chú: Hoa nhài, Cam chanh, Trà đen</p>
+<div class="flex items-center gap-2">
+<div class="flex text-primary">
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-xs text-outline">(24 nhận xét)</span>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group">
+<div onclick="window.location.href='product-detail.html'" style="cursor:pointer;" class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container mb-6">
+<img alt="Dalat Arabica coffee beans" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Specialty coffee beans scattered on a rustic wooden surface with a sprig of fresh coffee leaves in soft focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDK-2RmsggFtpsrAsW0jejZ_c46rkqTmZ2WgdMyXV_qsNpvMniwr69sfYP96x2zL0vfbJt3KKKx6_8jvjyamwCDUBHkznxFvGUzwfqCh8hCRRZHEU0Xahmb_Wni2Qn5kWJ_Xj0oT3JZAzHp_cxciSiPemMOBOX5x98B6G9XqBPESZCCKr5MkpDLqiCuy5ND-BAanGh7Zr95YBHA33S-cUcqNKoqJRRY2-RxyAQLC02K2qN5mrHYisPkGNZYkwimMIbHufovV50R6SO2"/>
+<button onclick="event.stopPropagation(); window.location.href='cart.html';" class="absolute bottom-4 right-4 w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300"><span class="material-symbols-outlined">add_shopping_cart</span></button>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-serif text-xl text-primary leading-tight">Đà Lạt Arabica Heritage</h3>
+<span class="font-body font-semibold text-primary">280.000đ</span>
+</div>
+<p class="text-sm text-on-surface-variant mb-4 italic">Ghi chú: Chocolate, Hạt dẻ, Mật ong</p>
+<div class="flex items-center gap-2">
+<div class="flex text-primary">
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm">star</span>
+</div>
+<span class="text-xs text-outline">(42 nhận xét)</span>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group">
+<div onclick="window.location.href='product-detail.html'" style="cursor:pointer;" class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container mb-6">
+<img alt="Fellow Ode Grinder" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Matte black high-end electric coffee grinder sitting on a clean white marble countertop in a modern minimal kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASAEsHcKkoXuSnRQJblya64w0FWbJE74LNi9PxRZ_HSdYVbCWobE9UTt5LcC8RfaInxKCWC7tRwXXgWf7gAULNTH43w5GzCcYiTrAd9EZ80FeyYbMLWNSRZHmjYxjti0273sZHATm1LsO3uXWIX2IX9QdHIiHjpzgbU74YgNIlggaE-MXHnF4MYSqCbbHmIs_AiBYSEAhD6gxgKAJz8l-KO3snCqaIHjT5qdOcUHdWt7tF2f4z6hzOgun8j6QFMsk-Y-E5Wbr1G5i_"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-on-primary px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Premium</span>
+</div>
+<button onclick="event.stopPropagation(); window.location.href='cart.html';" class="absolute bottom-4 right-4 w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300"><span class="material-symbols-outlined">add_shopping_cart</span></button>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-serif text-xl text-primary leading-tight">Máy xay Fellow Ode Gen 2</h3>
+<span class="font-body font-semibold text-primary">9.500.000đ</span>
+</div>
+<p class="text-sm text-on-surface-variant mb-4 italic">Thiết bị pha chế cao cấp</p>
+<div class="flex items-center gap-2">
+<div class="flex text-primary">
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-xs text-outline">(15 nhận xét)</span>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group">
+<div onclick="window.location.href='product-detail.html'" style="cursor:pointer;" class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container mb-6">
+<img alt="Cold Brew Coffee Pack" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Minimal glass bottle of cold brew coffee next to a glass of ice with condensation, soft atmospheric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmdtTEyL75bUJAXNw6duB6OvaEJe8AI0HvBn9AqR22uaHBgYg1ViJ0-WwCDdX494G1aOs952u3EupbSldPi_w2omDsnzAnygBRiIdFfyTe83RSAxLKn4RqDFkcwaM6ienX-UtSGwOPo2y97HWsL3yklmvVF37eTVp2hS5CVGKXcWYGlFgAlgOM9QaRhN13OKGNrOeSGEHRxFXExcHiPZB8MnxvI9uAABZdsqVbBwjf4K7hg5TEIW-yOU-DPY4CY1zHSb7ZghB4D90N"/>
+<button onclick="event.stopPropagation(); window.location.href='cart.html';" class="absolute bottom-4 right-4 w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300"><span class="material-symbols-outlined">add_shopping_cart</span></button>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-serif text-xl text-primary leading-tight">Cold Brew Signature Pack</h3>
+<span class="font-body font-semibold text-primary">420.000đ</span>
+</div>
+<p class="text-sm text-on-surface-variant mb-4 italic">Ghi chú: Trái cây chín, Rượu vang</p>
+<div class="flex items-center gap-2">
+<div class="flex text-primary">
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm">star</span>
+</div>
+<span class="text-xs text-outline">(31 nhận xét)</span>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group">
+<div onclick="window.location.href='product-detail.html'" style="cursor:pointer;" class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container mb-6">
+<img alt="Colombia Huila" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Professional coffee tasting setup with multiple white porcelain bowls and a silver cupping spoon on a warm wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1eszWreDSbBxZdjWhq6q6mFP3bGB9uhRXKTcYl_9N92SvAGa9b3s7jGZCpJRQ5tWTPz14CI1Xa6qS3uwwZYkXIeVJa_C-lF30ywFO99M0UCdkTP4ZjeN_eWsrlr4yBdLoihP4D7styR2PSJ4E__BHTiwg4Dgr7HAGeFmPQbfYwhlzz52zP4NV9Mzq9iyw53B915qPhC8O9na9oEpHyBNAXTgXkI9DkRmtadpu4Vhf8q3X20EY19Kwy7JevLRntE5_bsN-Pij_ux1j"/>
+<button onclick="event.stopPropagation(); window.location.href='cart.html';" class="absolute bottom-4 right-4 w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300"><span class="material-symbols-outlined">add_shopping_cart</span></button>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-serif text-xl text-primary leading-tight">Colombia Huila Supremo</h3>
+<span class="font-body font-semibold text-primary">310.000đ</span>
+</div>
+<p class="text-sm text-on-surface-variant mb-4 italic">Ghi chú: Táo đỏ, Đường nâu, Caramel</p>
+<div class="flex items-center gap-2">
+<div class="flex text-primary">
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm">star</span>
+</div>
+<span class="text-xs text-outline">(18 nhận xét)</span>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group">
+<div onclick="window.location.href='product-detail.html'" style="cursor:pointer;" class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-container mb-6">
+<img alt="Hario V60 Set" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A glass V60 coffee dripper with a white paper filter and freshly ground coffee, artisan aesthetic with dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUb-kNq9yizpAokCsmXZoLIT-Ck8dBnDMcsjFCLsMe3fuZhJHU-JqrTdJRGsbLNnsC_WeFsMAd2QJySkuScx34164wIAXgPpLWTPz1Ui-XydlCresWyxC_szMavnX7hvjfdkXnMKZkHByxeEK-h6X_kq1LnH1qJDH8xlqRWHfsclorAbSI7GXoQrV3rx_BW7muf0EoxtnWJcOS4z7HPiI8OdmPm0DxbF3lP2mOE46LjUzDQqKF_jdd5zzg1LHId2VyI2vvSq-649_d"/>
+<button onclick="event.stopPropagation(); window.location.href='cart.html';" class="absolute bottom-4 right-4 w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300"><span class="material-symbols-outlined">add_shopping_cart</span></button>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-serif text-xl text-primary leading-tight">Hario V60 Craft Kit</h3>
+<span class="font-body font-semibold text-primary">1.150.000đ</span>
+</div>
+<p class="text-sm text-on-surface-variant mb-4 italic">Bộ pha Pour-over cơ bản</p>
+<div class="flex items-center gap-2">
+<div class="flex text-primary">
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined !text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-xs text-outline">(56 nhận xét)</span>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-20 flex justify-center gap-4">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full bg-primary text-on-primary font-bold">1</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant text-primary hover:bg-primary-fixed transition-all font-bold">2</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant text-primary hover:bg-primary-fixed transition-all font-bold">3</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-[#f8f3f0] dark:bg-[#1a0f0a] full-width py-12 px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 w-full max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="text-xl font-serif italic text-[#25160e] dark:text-[#fdf8f5] mb-6">
+                    The Sensory Roast
+                </div>
+<p class="font-sans text-sm text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 leading-relaxed">
+                    Nơi hội tụ những tâm hồn yêu cà phê Specialty và trân trọng những giá trị thủ công nguyên bản.
+                </p>
+</div>
+<div>
+<h4 class="font-serif text-lg text-[#25160e] dark:text-[#fdf8f5] mb-6">Sản phẩm</h4>
+<ul class="space-y-4">
+<li><a class="font-sans text-sm text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-[#25160e] dark:hover:text-[#ffffff] hover:translate-x-1 transition-transform inline-block" href="products.html">Cà phê Hạt</a></li>
+<li><a class="font-sans text-sm text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-[#25160e] dark:hover:text-[#ffffff] hover:translate-x-1 transition-transform inline-block" href="products.html">Cà phê Bột</a></li>
+<li><a class="font-sans text-sm text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-[#25160e] dark:hover:text-[#ffffff] hover:translate-x-1 transition-transform inline-block" href="products.html">Dụng cụ pha chế</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-serif text-lg text-[#25160e] dark:text-[#fdf8f5] mb-6">Hỗ trợ</h4>
+<ul class="space-y-4">
+<li><a class="font-sans text-sm text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-[#25160e] dark:hover:text-[#ffffff] hover:translate-x-1 transition-transform inline-block" href="index.html">Chính sách bảo mật</a></li>
+<li><a class="font-sans text-sm text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-[#25160e] dark:hover:text-[#ffffff] hover:translate-x-1 transition-transform inline-block" href="#">Điều khoản dịch vụ</a></li>
+<li><a class="font-sans text-sm text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-[#25160e] dark:hover:text-[#ffffff] hover:translate-x-1 transition-transform inline-block" href="index.html">Vận chuyển</a></li>
+<li><a class="font-sans text-sm text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-[#25160e] dark:hover:text-[#ffffff] hover:translate-x-1 transition-transform inline-block" href="index.html">Liên hệ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-serif text-lg text-[#25160e] dark:text-[#fdf8f5] mb-6">Bản tin</h4>
+<div class="relative">
+<input class="w-full bg-transparent border-b border-outline-variant py-2 pr-10 focus:outline-none focus:border-primary text-sm font-sans placeholder:text-outline/50" placeholder="Email của bạn" type="email"/>
+<button class="absolute right-0 top-1/2 -translate-y-1/2 text-primary hover:translate-x-1 transition-transform">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-sans text-xs text-[#3c2a21]/40 dark:text-[#fdf8f5]/40 uppercase tracking-widest">© 2024 The Sensory Roast. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined !text-lg">social_leaderboard</span></a>
+<a class="text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined !text-lg">photo_camera</span></a>
+<a class="text-[#3c2a21]/60 dark:text-[#fdf8f5]/60 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined !text-lg">play_circle</span></a>
+</div>
+</div>
+</footer>
+</body></html>
